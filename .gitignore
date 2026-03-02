@@ -1,0 +1,66 @@
+#############################################
+# GENERAL
+#############################################
+*.log
+*.tmp
+*.swp
+*.bak
+*.DS_Store
+Thumbs.db
+
+#############################################
+# ENV / SECRETS (IMPORTANT)
+#############################################
+.env
+.env.*
+*.env
+
+#############################################
+# NODE / EXPRESS (item-service)
+#############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+#############################################
+# SPRING BOOT / JAVA (order & payment)
+#############################################
+target/
+build/
+out/
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper downloads
+.mvn/wrapper/maven-wrapper.jar
+
+#############################################
+# IDE FILES (IntelliJ / VSCode / Eclipse)
+#############################################
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+#############################################
+# DOCKER
+#############################################
+docker-compose.override.yml
+*.pid
+
+#############################################
+# SYSTEM FILES
+#############################################
+Desktop.ini
+
+#############################################
+# TEST / COVERAGE
+#############################################
+coverage/
